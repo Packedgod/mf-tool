@@ -74,7 +74,7 @@ export const GENERATED_MANAGER_REGISTRY = [
     "source": {
       "label": "www.icicipruamc.com official factsheet",
       "url": "https://www.icicipruamc.com/blob/knowledgecentre/factsheet-schemes/Schemes/5.%20Solution%20Oriented%20Scheme%20s/ICICI%20Prudential%20Retirement%20Fund%20-%20Hybrid%20Conservative%20Plan.pdf",
-      "asOf": "2026-11-23"
+      "asOf": "2026-11-30"
     }
   },
   {
@@ -300,7 +300,7 @@ export const GENERATED_MANAGER_REGISTRY = [
 ];
 
 export const GENERATED_REGISTRY_META = {
-  "generatedAt": "2026-11-23T13:17:45.420Z",
+  "generatedAt": "2026-11-30T14:03:10.040Z",
   "officialSourcesScanned": 10,
   "records": 15,
   "officialSitesDiscovered": 41
