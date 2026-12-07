@@ -74,7 +74,630 @@ export const GENERATED_MANAGER_REGISTRY = [
     "source": {
       "label": "www.icicipruamc.com official factsheet",
       "url": "https://www.icicipruamc.com/blob/knowledgecentre/factsheet-schemes/Schemes/5.%20Solution%20Oriented%20Scheme%20s/ICICI%20Prudential%20Retirement%20Fund%20-%20Hybrid%20Conservative%20Plan.pdf",
-      "asOf": "2026-11-30"
+      "asOf": "2026-12-07"
+    }
+  },
+  {
+    "id": "switch-out-of-units-will-be-the-rate-prevailing-mutualfund-adityabirlacapital-com",
+    "name": "switch-out of units will be the rate prevailing",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "Aditya Birla Sun Life Flexi Cap Fund20.40%12.16%9.88%14.42%0.91%",
+      "Aditya Birla Sun Life Business Cycle Fund9.27%NANA11.72%-0.52%",
+      "Aditya Birla Sun Life Conglomerate Fund-0.33%NANANA-9.50%",
+      "Aditya Birla Sun Life Nifty 50 Index Fund13.97%10.71%6.09%7.19%-9.92%",
+      "Aditya Birla Sun Life Nifty Next 50 Index Fund11.10%NANA15.19%-2.91%",
+      "Aditya Birla Sun Life Nifty 50 Equal Weight Index Fund10.95%NA9.62%10.61%-5.13%",
+      "Aditya Birla Sun Life Nifty Midcap 150 Index Fund16.11%NA12.78%12.76%-4.79%",
+      "Aditya Birla Sun Life Nifty Smallcap 50 Index Fund15.23%NA11.48%16.34%4.92%",
+      "Aditya Birla Sun Life Nifty India Defence Index Fund9.87%NANANA6.36%",
+      "Aditya Birla Sun Life BSE India Infrastructure Index Fund-8.65%NANANA-11.20%",
+      "Aditya Birla Sun Life BSE 500 Quality 50 Index Fund-0.11%NANANA-4.58%",
+      "Aditya Birla Sun Life BSE 500 Momentum 50 Index Fund2.06%NANANA-1.84%",
+      "Aditya Birla Sun Life BSE Sensex ETF10.19%10.37%5.84%6.38%-10.45%",
+      "Aditya Birla Sun Life Nifty 50 ETF10.93%11.49%6.65%7.69%-9.47%",
+      "Aditya Birla Sun Life Nifty Next 50 ETF12.55%NA10.84%16.37%-2.16%",
+      "Aditya Birla Sun Life Nifty Bank ETF9.61%NA7.58%9.11%-4.93%",
+      "Aditya Birla Sun Life Nifty Healthcare ETF14.03%NA14.47%21.76%12.32%",
+      "Aditya Birla Sun Life Nifty IT ETF0.80%NA0.80%4.28%-6.54%",
+      "Aditya Birla Sun Life Nifty PSE ETF-3.44%NANANA-8.21%",
+      "Aditya Birla Sun Life Nifty 200 Momentum 30 ETF10.74%NANA8.79%-9.07%",
+      "Aditya Birla Sun Life Nifty 200 Quality 30 ETF7.44%NANA6.91%-9.11%",
+      "Aditya Birla Sun Life Silver ETF24.86%NANA34.99%21.96%",
+      "Aditya Birla Sun Life Gold ETF11.64%15.53%22.86%30.58%15.42%",
+      "Aditya Birla Sun Life BSE Top 10 Banks ETF-15.78%NANANA0.17%",
+      "Aditya Birla Sun Life MSCI India ETF-11.55%NANANA-6.98%",
+      "Months Debt Index Fund",
+      "Aditya Birla Sun Life CRISIL Liquid Overnight ETF5.69%NANA5.59%4.81%",
+      "Aditya Birla Sun Life Gold Fund9.99%14.69%22.21%30.03%15.44%",
+      "Aditya Birla Sun Life Silver ETF Fund of Fund23.87%NANA33.58%20.53%",
+      "Fund Category: Fund of Funds"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "switch-out-of-units-will-be-the-mutualfund-adityabirlacapital-com",
+    "name": "switch-out of units will be the",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "Aditya Birla Sun Life Multi Cap Fund13.58%NA10.05%12.80%0.15%",
+      "Oriented Fund)",
+      "Aditya Birla Sun Life Aggressive Hybrid Fund17.05%8.59%6.43%8.80%-5.04%"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "switch-out-of-units-will-be-the-rate-mutualfund-adityabirlacapital-com",
+    "name": "switch-out of units will be the rate",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "Aditya Birla Sun Life Small Cap Fund12.20%11.24%11.16%13.00%6.88%",
+      "Aditya Birla Sun Life Quant Fund-1.55%NANANA-1.74%",
+      "Aditya Birla Sun Life Retirement Fund -The 40s Plan8.42%NA7.07%9.34%-4.47%",
+      "Aditya Birla Sun Life Retirement Fund -The 50s Plan5.32%NA5.28%6.37%0.38%",
+      "Aditya Birla Sun Life Conservative Hybrid Fund8.99%7.07%6.70%7.47%0.93%",
+      "Aditya Birla Sun Life Floating Interest Rates Fund7.79%6.87%6.54%7.05%5.39%",
+      "Aditya Birla Sun Life Ultra Short to Short Term Fund7.08%6.30%5.88%6.36%4.77%",
+      "Aditya Birla Sun Life Banking and PSU Debt Fund7.58%6.61%5.76%6.38%3.13%",
+      "Aditya Birla Sun Life Short Term Fund7.14%6.65%6.06%6.75%3.92%",
+      "Aditya Birla Sun Life Dynamic Term Fund7.44%5.40%6.48%6.94%3.92%",
+      "Aditya Birla Sun Life Medium Term Fund8.72%8.16%11.71%9.57%6.65%",
+      "Aditya Birla Sun Life Credit Risk Fund8.41%8.17%9.80%11.91%10.24%",
+      "Aditya Birla Sun Life Gilt Fund8.02%6.00%4.25%4.71%0.24%",
+      "Aditya Birla Sun Life Long Term Fund6.13%NANA5.70%0.36%",
+      "6 Months Debt Index Fund",
+      "Aditya Birla Sun Life Nifty SDL Apr 2027 Index Fund6.06%NANA7.13%5.31%",
+      "Index -Sep 2027 Fund",
+      "2028 Index Fund",
+      "Aditya Birla Sun Life CRISIL IBX Gilt Apr 2028 Index Fund6.54%NANA6.69%4.08%",
+      "Aditya Birla Sun Life CRISIL IBX Gilt Apr 2029 Index Fund7.34%NANA7.23%3.53%",
+      "Fund Category: Hybrid Fund of Funds",
+      "Aditya Birla Sun Life US Treasury 1-3 year Bonds ETFs",
+      "Aditya Birla Sun Life US Treasury 3-10 year Bonds ETFs"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "harish-krishnan-mutualfund-adityabirlacapital-com",
+    "name": "Harish Krishnan",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "Scheme Returns (CAGR)7.72%NANANA2.61%"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "dhaval-joshi-mutualfund-adityabirlacapital-com",
+    "name": "Dhaval Joshi",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "6Aditya Birla Sun Life Balanced Advantage Fund112"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "kunal-sangoi-mutualfund-adityabirlacapital-com",
+    "name": "Kunal Sangoi",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "6Aditya Birla Sun Life Global Excellence Equity Fund of Fund319"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "harshil-suvarnkar-mutualfund-adityabirlacapital-com",
+    "name": "Harshil Suvarnkar",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "2Aditya Birla Sun Life Small Cap Fund33"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "vishal-gajwani-mutualfund-adityabirlacapital-com",
+    "name": "Vishal Gajwani",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "18Aditya Birla Sun Life CRISIL Broad Based Gilt ETF283"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "pavas-pethia-mutualfund-adityabirlacapital-com",
+    "name": "Pavas Pethia",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "2Aditya Birla Sun Life Mid Cap Fund30"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "dhaval-shah-mutualfund-adityabirlacapital-com",
+    "name": "Dhaval Shah",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "2Aditya Birla Sun Life Business Cycle Fund54"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "dhaval-gala-mutualfund-adityabirlacapital-com",
+    "name": "Dhaval Gala",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "3Aditya Birla Sun Life Transportation and Logistics Fund87"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "chanchal-khandelwal-mutualfund-adityabirlacapital-com",
+    "name": "Chanchal Khandelwal",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "4Aditya Birla Sun Life Multi Asset Allocation Fund118"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "jonas-bhutta-mutualfund-adityabirlacapital-com",
+    "name": "Jonas Bhutta",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "4Aditya Birla Sun Life Aggressive Hybrid Fund115"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "kartikeya-singh-mutualfund-adityabirlacapital-com",
+    "name": "Kartikeya Singh",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "3Aditya Birla Sun Life Retirement Fund -The 30s Plan93"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "mohit-sharma-mutualfund-adityabirlacapital-com",
+    "name": "Mohit Sharma",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "1Aditya Birla Sun Life Quant Fund81"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "lovelish-solanki-mutualfund-adityabirlacapital-com",
+    "name": "Lovelish Solanki",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "15Aditya Birla Sun Life CRISIL IBX SDL Jun 2032 Index Fund277"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "krina-mehta-mutualfund-adityabirlacapital-com",
+    "name": "Krina Mehta",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "3Aditya Birla Sun Life Balanced Advantage Fund112"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "rohit-karan-mutualfund-adityabirlacapital-com",
+    "name": "Rohit Karan",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "1Aditya Birla Sun Life Arbitrage Fund106"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "bhupesh-bameta-mutualfund-adityabirlacapital-com",
+    "name": "Bhupesh Bameta",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "2Aditya Birla Sun Life Balanced Advantage Fund112"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "sachin-wankhede-mutualfund-adityabirlacapital-com",
+    "name": "Sachin Wankhede",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "13Aditya Birla Sun Life US Treasury 3-10 year Bonds ETFs Passive FOF328"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "kaustubh-gupta-mutualfund-adityabirlacapital-com",
+    "name": "Kaustubh Gupta",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "1Aditya Birla Sun Life Multi Asset Allocation Fund118"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "sunaina-da-cunha-mutualfund-adityabirlacapital-com",
+    "name": "Sunaina Da Cunha",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "11Aditya Birla Sun Life CRISIL Broad Based Gilt ETF283"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "sanjay-pawar-mutualfund-adityabirlacapital-com",
+    "name": "Sanjay Pawar",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "4Aditya Birla Sun Life Credit Risk Fund160"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "anuj-jain-mutualfund-adityabirlacapital-com",
+    "name": "Anuj Jain",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "Index Fund"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "monika-gandhi-mutualfund-adityabirlacapital-com",
+    "name": "Monika Gandhi",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "2Aditya Birla Sun Life Financial Services Sectoral Debt Fund166"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "vighnesh-gupta-mutualfund-adityabirlacapital-com",
+    "name": "Vighnesh Gupta",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "1Aditya Birla Sun Life Ultra Short Term Fund136"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "mehul-dama-mutualfund-adityabirlacapital-com",
+    "name": "Mehul Dama",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "6Aditya Birla Sun Life US Treasury 3-10 year Bonds ETFs Passive FOF328"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "priya-sridhar-mutualfund-adityabirlacapital-com",
+    "name": "Priya Sridhar",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "27Aditya Birla Sun Life Silver ETF Fund of Fund313"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "sanjay-godambe-mutualfund-adityabirlacapital-com",
+    "name": "Sanjay Godambe",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "27Aditya Birla Sun Life Silver ETF Fund of Fund313"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
+    }
+  },
+  {
+    "id": "who-manages-investments-of-the-mutualfund-adityabirlacapital-com",
+    "name": "who manages investments of the",
+    "amc": "mutualfund.adityabirlacapital.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "Aditya Birla Sun Life CRISIL Liquid Overnight ETF"
+    ],
+    "managingSince": null,
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "mutualfund.adityabirlacapital.com official factsheet",
+      "url": "https://mutualfund.adityabirlacapital.com/-/media/bsl/files/resources/factsheets/2026/absl-sebi-factsheet_november-2026.pdf",
+      "asOf": "november-2026"
     }
   },
   {
@@ -300,8 +923,8 @@ export const GENERATED_MANAGER_REGISTRY = [
 ];
 
 export const GENERATED_REGISTRY_META = {
-  "generatedAt": "2026-11-30T14:03:10.040Z",
-  "officialSourcesScanned": 10,
-  "records": 15,
+  "generatedAt": "2026-12-07T13:54:48.110Z",
+  "officialSourcesScanned": 11,
+  "records": 45,
   "officialSitesDiscovered": 41
 };
