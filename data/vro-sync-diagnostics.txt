@@ -2,28 +2,28 @@
 > managerlens@0.9.0 sync:vro
 > node scripts/sync-vro-sitemap-universe.mjs
 
-(node:2250) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/runner/work/mf-tool/mf-tool/data/vro-universe.generated.js?t=1797271037705 is not specified and it doesn't parse as CommonJS.
+(node:2194) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/runner/work/mf-tool/mf-tool/data/vro-universe.generated.js?t=1797497337126 is not specified and it doesn't parse as CommonJS.
 Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
 To eliminate this warning, add "type": "module" to /home/runner/work/mf-tool/mf-tool/package.json.
 (Use `node --trace-warnings ...` to show where the warning was created)
-Discovered 1874 direct-plan fund pages from 18 sitemaps.
-Processed 100/1874
-Processed 200/1874
-Processed 300/1874
-Processed 400/1874
-Processed 500/1874
-Processed 600/1874
-Processed 700/1874
-Processed 800/1874
-Processed 900/1874
-Processed 1000/1874
-Processed 1100/1874
-Processed 1200/1874
-Processed 1300/1874
-Processed 1400/1874
-Processed 1500/1874
-Processed 1600/1874
-Processed 1700/1874
-Processed 1800/1874
-Wrote 610 managers and 1874 funds across 56 fund houses.
+Discovered 1876 direct-plan fund pages from 18 sitemaps.
+Processed 100/1876
+Processed 200/1876
+Processed 300/1876
+Processed 400/1876
+Processed 500/1876
+Processed 600/1876
+Processed 700/1876
+Processed 800/1876
+Processed 900/1876
+Processed 1000/1876
+Processed 1100/1876
+Processed 1200/1876
+Processed 1300/1876
+Processed 1400/1876
+Processed 1500/1876
+Processed 1600/1876
+Processed 1700/1876
+Processed 1800/1876
+Wrote 609 managers and 1876 funds across 56 fund houses.
 Exit code: 0
