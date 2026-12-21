@@ -58,12 +58,68 @@ export const GENERATED_MANAGER_REGISTRY = [
     }
   },
   {
+    "id": "sanket-gaidhani-www-icicipruamc-com",
+    "name": "Sanket Gaidhani",
+    "amc": "icicipruamc.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "Scan to view the Scheme Information"
+    ],
+    "managingSince": "2025-08-01",
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "www.icicipruamc.com official factsheet",
+      "url": "https://www.icicipruamc.com/blob/knowledgecentre/factsheet-schemes/Schemes/5.%20Solution%20Oriented%20Scheme%20s/ICICI%20Prudential%20Retirement%20Fund%20-%20Pure%20Equity%20Plan.pdf",
+      "asOf": "2026-12-21"
+    }
+  },
+  {
+    "id": "darshil-dedhia-www-icicipruamc-com",
+    "name": "Darshil Dedhia",
+    "amc": "icicipruamc.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "Scan to view the Scheme Information"
+    ],
+    "managingSince": "2024-01-01",
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "www.icicipruamc.com official factsheet",
+      "url": "https://www.icicipruamc.com/blob/knowledgecentre/factsheet-schemes/Schemes/5.%20Solution%20Oriented%20Scheme%20s/ICICI%20Prudential%20Retirement%20Fund%20-%20Hybrid%20Conservative%20Plan.pdf",
+      "asOf": "2026-12-21"
+    }
+  },
+  {
+    "id": "rohit-lakhotia-mr-sanket-gaidhani-has-been-www-icicipruamc-com",
+    "name": "Rohit Lakhotia. Mr. Sanket Gaidhani has been",
+    "amc": "icicipruamc.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "Scan to view the Scheme Information"
+    ],
+    "managingSince": "2025-08-01",
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "www.icicipruamc.com official factsheet",
+      "url": "https://www.icicipruamc.com/blob/knowledgecentre/factsheet-schemes/Schemes/5.%20Solution%20Oriented%20Scheme%20s/ICICI%20Prudential%20Retirement%20Fund%20-%20Pure%20Equity%20Plan.pdf",
+      "asOf": "2026-12-21"
+    }
+  },
+  {
     "id": "overseas-investment-is-www-icicipruamc-com",
     "name": "overseas investment is",
     "amc": "icicipruamc.com",
     "role": "Fund manager",
     "schemeAliases": [
-      "Note : The Scheme will have a lock in period of at least five years or till the Retirement age",
       "Note : The Scheme will have a lock in period of at least five years or till the Retirement age, whichever is earlier."
     ],
     "managingSince": null,
@@ -74,7 +130,64 @@ export const GENERATED_MANAGER_REGISTRY = [
     "source": {
       "label": "www.icicipruamc.com official factsheet",
       "url": "https://www.icicipruamc.com/blob/knowledgecentre/factsheet-schemes/Schemes/5.%20Solution%20Oriented%20Scheme%20s/ICICI%20Prudential%20Retirement%20Fund%20-%20Hybrid%20Conservative%20Plan.pdf",
-      "asOf": "2026-12-14"
+      "asOf": "2026-12-21"
+    }
+  },
+  {
+    "id": "rohit-lakhotia-mr-darshil-dedhia-has-been-www-icicipruamc-com",
+    "name": "Rohit Lakhotia. Mr. Darshil Dedhia has been",
+    "amc": "icicipruamc.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "Scan to view the Scheme Information"
+    ],
+    "managingSince": "2024-01-01",
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "www.icicipruamc.com official factsheet",
+      "url": "https://www.icicipruamc.com/blob/knowledgecentre/factsheet-schemes/Schemes/5.%20Solution%20Oriented%20Scheme%20s/ICICI%20Prudential%20Retirement%20Fund%20-%20Pure%20Debt%20Plan.pdf",
+      "asOf": "2026-12-21"
+    }
+  },
+  {
+    "id": "manasvi-shah-www-icicipruamc-com",
+    "name": "Manasvi Shah",
+    "amc": "icicipruamc.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "Scan to view the Scheme Information"
+    ],
+    "managingSince": "2025-08-01",
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "www.icicipruamc.com official factsheet",
+      "url": "https://www.icicipruamc.com/blob/knowledgecentre/factsheet-schemes/Schemes/5.%20Solution%20Oriented%20Scheme%20s/ICICI%20Prudential%20Retirement%20Fund%20-%20Hybrid%20Conservative%20Plan.pdf",
+      "asOf": "2026-12-21"
+    }
+  },
+  {
+    "id": "rohit-lakhotia-ms-manasvi-shah-has-been-www-icicipruamc-com",
+    "name": "Rohit Lakhotia. Ms. Manasvi Shah has been",
+    "amc": "icicipruamc.com",
+    "role": "Fund manager",
+    "schemeAliases": [
+      "Scan to view the Scheme Information"
+    ],
+    "managingSince": "2025-08-01",
+    "managingSinceInception": false,
+    "verified": true,
+    "confidence": 0.82,
+    "sourceType": "Official AMC factsheet — automated extraction",
+    "source": {
+      "label": "www.icicipruamc.com official factsheet",
+      "url": "https://www.icicipruamc.com/blob/knowledgecentre/factsheet-schemes/Schemes/5.%20Solution%20Oriented%20Scheme%20s/ICICI%20Prudential%20Retirement%20Fund%20-%20Hybrid%20Conservative%20Plan.pdf",
+      "asOf": "2026-12-21"
     }
   },
   {
@@ -300,8 +413,8 @@ export const GENERATED_MANAGER_REGISTRY = [
 ];
 
 export const GENERATED_REGISTRY_META = {
-  "generatedAt": "2026-12-14T19:44:19.037Z",
+  "generatedAt": "2026-12-21T10:57:52.838Z",
   "officialSourcesScanned": 10,
-  "records": 15,
+  "records": 21,
   "officialSitesDiscovered": 41
 };
